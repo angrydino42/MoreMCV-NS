@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "moremcv_ns:aspen_ns_trapped_chest",
+    "moremcv_ns:cedar_trapped_chest",
+    "moremcv_ns:coconut_trapped_chest",
+    "moremcv_ns:cypress_trapped_chest",
+    "moremcv_ns:fir_ns_trapped_chest",
+    "moremcv_ns:ghaf_trapped_chest",
+    "moremcv_ns:joshua_trapped_chest",
+    "moremcv_ns:larch_ns_trapped_chest",
+    "moremcv_ns:mahogany_trapped_chest",
+    "moremcv_ns:maple_trapped_chest",
+    "moremcv_ns:olive_trapped_chest",
+    "moremcv_ns:palo_verde_trapped_chest",
+    "moremcv_ns:redwood_trapped_chest",
+    "moremcv_ns:saxaul_trapped_chest",
+    "moremcv_ns:sugi_trapped_chest",
+    "moremcv_ns:willow_trapped_chest",
+    "moremcv_ns:wisteria_trapped_chest"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "moremcv_ns",
+	"version": "1.0.0",
+	"name": "MoreMCV [NS]",
+	"description": "'We want more chests' said nobody ever",
+	"authors": [
+		"AngryDino42 / DinoNZ"
+	],
+	"license": "MIT",
+	"icon": "assets/moremcv_ns/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.dino.moremcv.DinoMoreMCV"
+		],
+		"client": [
+			"net.dino.moremcv.client.DinoMMCVClient"
+		],
+		"fabric-datagen": [
+			"net.dino.moremcv.DinoMMCVDataGenerator"
+		]
+	},
+	"mixins": [
+		"dino_mcv.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"lolmcv": ">=1.5.6"
+	}
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "chest",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "natures_spirit:cypress_planks"
+    }
+  },
+  "result": {
+    "item": "moremcv_ns:cypress_chest"
+  }
+}

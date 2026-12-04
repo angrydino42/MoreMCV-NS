@@ -1,0 +1,7 @@
+{
+    "parent": "moremcv_ns:block/chests/chest_base",
+    "textures": {
+        "wood_type": "moremcv_ns:entity/chest/cedar",
+        "particle": "natures_spirit:block/cedar_planks"
+    }
+}

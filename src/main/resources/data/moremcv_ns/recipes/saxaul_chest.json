@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "chest",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "natures_spirit:saxaul_planks"
+    }
+  },
+  "result": {
+    "item": "moremcv_ns:saxaul_chest"
+  }
+}
